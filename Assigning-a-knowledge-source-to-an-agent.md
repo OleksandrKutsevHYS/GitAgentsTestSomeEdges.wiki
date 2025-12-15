@@ -8,7 +8,6 @@ Once your collection is ready:
 4. Under **Select Knowledge Source**, pick your desired collection from the dropdown.
 
 [[images/Assigning_a_knowledge_source_to_an_agent.png[Image]]
-![image](/images/Assigning_a_knowledge_source_to_an_agent.png)
 
 5. **Save** changes.
 
