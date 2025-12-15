@@ -7,7 +7,7 @@ Once your collection is ready:
 3. Scroll to the **Knowledge Source** section.  
 4. Under **Select Knowledge Source**, pick your desired collection from the dropdown.
 
-[[/images/cookbook_1_1.ext|ALT TEXT]]
+[[/images/cookbook_1_1.png]]
 
 5. **Save** changes.
 
