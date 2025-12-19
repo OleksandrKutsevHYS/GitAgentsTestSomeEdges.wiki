@@ -25,7 +25,8 @@ sed \-i '' "s|CREW\_SAVEFILES\_PATH=/c/savefiles|CREW\_SAVEFILES\_PATH=$savefile
 ```
 After selecting directory, it also has to be added to docker shared directories to avoid issues with permissions (docker desktop-\>settings-\>resources-\>file sharing)
 
-![Image](https://drive.google.com/uc?export=view&id=1JYf5VuXfdw4hjLnJfUpSCc0ngwzFaUee)
+![image](https://drive.google.com/file/d/1JYf5VuXfdw4hjLnJfUpSCc0ngwzFaUee/uc?export=view)
+
 
 **4\. Run the Project**
 
