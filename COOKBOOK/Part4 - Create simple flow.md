@@ -232,3 +232,9 @@ As your flow runs:
 
 Also, as **Create File Tool** was used, file with result of agent's work was created according to provided instruction and can be found inside **savefiles** directory:
 ![image](../images/cookbook_4_8.png)
+
+---
+## Quick navigation
+[Previous step](<../wiki/Part3---Instruction-for-import-export-on-linux>)
+
+[Next step](<../wiki/Part5---Expanding-the-functionality-of-the-Flow>)

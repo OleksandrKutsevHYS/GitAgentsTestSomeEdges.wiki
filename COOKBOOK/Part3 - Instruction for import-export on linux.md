@@ -65,3 +65,9 @@ Imported flow will be available in the flows list.
 
 * If flow contains projects, agents, LLMs and/or tools configurations, they will be imported as well.
 * LLMs API keys are being ignored during the export/import process. They must be set manually after import.
+
+---
+## Quick navigation
+[Previous step](<../wiki/Part2---Instruction-for-update-on-linux>)
+
+[Next step](<../wiki/Part4---Create-simple-flow>)

@@ -361,3 +361,9 @@ To test it you can write simple curl command and provide to it expoected trigger
 ```
 curl -X POST "https://your-personal-url.ngrok-free.dev/webhooks/content_repurposer" -H "Content-Type: application/json" -d "{\"post_data\": \"post about benefits of using EpicStaff\"}"
 ```
+
+---
+## Quick navigation
+[Previous step](<../wiki/Part4---Create-simple-flow>)
+
+[Next step](<../wiki/Part6---Setup-realtime-agent-with-additional-agent>)

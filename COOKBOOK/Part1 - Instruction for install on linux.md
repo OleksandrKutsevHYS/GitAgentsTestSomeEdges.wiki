@@ -39,3 +39,7 @@ If build was already completed, project can be started by running following comm
 ```
 docker-compose up
 ```
+
+---
+## Quick navigation
+[Next step](<../wiki/Part2---Instruction-for-update-on-linux>)

@@ -116,3 +116,7 @@ During the chat session, you’ll see:
 ![image](../IMAGES/Cookbook_6_5.png)
 
 ⚠️ **Note**: Realtime chats are **not saved**. Once the session is closed, all messages are gone.
+
+---
+## Quick navigation
+[Previous step](<../wiki/Part5---Expanding-the-functionality-of-the-Flow>)

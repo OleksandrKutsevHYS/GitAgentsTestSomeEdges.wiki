@@ -7,7 +7,7 @@
 - [[MacOS Launch Instructions (Manual)|MacOS-Launch-Instructions-(Manual)]]
 
 ## LLMs configuration
-- [[How to set up models (Required step)|How-to-set-up-models-(Required-step)]]
+- [[How to set up models|How-to-set-up-models-(Required-step)]]
 - [[LLM Models tab|LLM-Models-tab]]
 - [[Quickstart Setup (OpenAI)|Quickstart-Setup-(OpenAI)]]
 
@@ -21,16 +21,16 @@
 - [[Creating a Project|Creating-a-Project]]
 - [[Project Main Page|Project-Main-Page]]
 - [[Settings|Settings]]
-- [[Task Tools|Task-Tools]]
 - [[Tasks|Tasks]]
+- [[Task Tools|Task-Tools]]
 
 ## Tools
 - [[About Tools|About-Tools]]
+- [[Types of tools in the system|Types-of-tools-in-the-system]]
 - [[Built-in Tools|Built-in-Tools]]
 - [[Custom Tools|Custom-Tools]]
 - [[MCP tools|MCP-tools]]
 - [[Python Tool Configs|Python-Tool-Configs]]
-- [[Types of tools in the system|Types-of-tools-in-the-system]]
 
 ## Built-in Tools
 - [[Append File Tool|Append-File-Tool]]
@@ -46,52 +46,52 @@
 
 ## Flow + Run flow
 - [[About Flows|About-Flows]]
-- [[Execution Statuses|Execution-Statuses]]
 - [[Running Flow|Running-Flow]]
+- [[Execution Statuses|Execution-Statuses]]
 
 ## Run session API
 - [[Run session API|Run-session-API]]
 
 ## Nodes
 - [[About Nodes|About-Nodes]]
-- [[Audio-to-Text Node|Audio-to-Text-Node]]
+- [[Start Node|Start-Node]]
+- [[Python Node|Python-Node]]
 - [[Conditional Edge Node|Conditional-Edge-Node]]
 - [[Decision Table Node|Decision-Table-Node]]
-- [[End Node|End-Node]]
-- [[File Extractor Node|File-Extractor-Node]]
-- [[Group|Group]]
 - [[Project Node|Project-Node]]
-- [[Python Node|Python-Node]]
-- [[Start Node|Start-Node]]
-- [[Subflow Node|Subflow-Node]]
+- [[File Extractor Node|File-Extractor-Node]]
+- [[Audio-to-Text Node|Audio-to-Text-Node]]
 - [[Webhook_Developer_Guide|Webhook_Developer_Guide]]
 - [[Webhook_User_Guide|Webhook_User_Guide]]
+- [[Subflow Node|Subflow-Node]]
+- [[End Node|End-Node]]
+- [[Group|Group]]
 
 ## Variables
 - [[About Variables|About-Variables]]
 - [[Domain|Domain]]
-- [[File variables|File-variables]]
 - [[Input Map|Input-Map]]
-- [[Missing Variables|Missing-Variables]]
 - [[Output Variable Path|Output-Variable-Path]]
 - [[Passing variables between nodes|Passing-variables-between-nodes]]
 - [[Using variables in projects|Using-variables-in-projects]]
 - [[Variables in python code (main)|Variables-in-python-code-(main)]]
+- [[File variables|File-variables]]
 - [[organization-variables|organization-variables]]
+- [[Missing Variables|Missing-Variables]]
 
 ## Human Input
+- [[About Human Input|About-Human-Input]]
 - [[How to enable Human Input|How-to-enable-Human-Input]]
 - [[What happens during execution|What-happens-during-execution]]
-- [[What is Human Input|About-Human-Input]]
 
 ## Knowledge
 - [[About knowledge|About-knowledge]]
-- [[Assigning a knowledge source to an agent|Assigning-a-knowledge-source-to-an-agent]]
-- [[Chunk Extraction message|Chunk-Extraction-message]]
-- [[Chunking strategy|Chunking-strategy]]
 - [[Create a Knowledge Collection|Create-a-Knowledge-Collection]]
-- [[Knowledge Query|Knowledge-Query]]
+- [[Chunking strategy|Chunking-strategy]]
 - [[Managing files in collection|Managing-files-in-collection]]
+- [[Assigning a knowledge source to an agent|Assigning-a-knowledge-source-to-an-agent]]
+- [[Knowledge Query|Knowledge-Query]]
+- [[Chunk Extraction message|Chunk-Extraction-message]]
 
 ## Memory
 - [[About Memory|About-Memory]]
@@ -101,9 +101,9 @@
 
 ## Realtime chat
 - [[About Realtime chat|About-Realtime-chat]]
+- [[Requirements to Enable Voice Chat|Requirements-to-Enable-Voice-Chat]]
 - [[Additional Realtime Settings|Additional-Realtime-Settings]]
 - [[How to Start Talking to Your Agent|How-to-Start-Talking-to-Your-Agent]]
-- [[Requirements to Enable Voice Chat|Requirements-to-Enable-Voice-Chat]]
 
 ## Import-Export
 - [[About Import-Export|About-Import-Export]]

@@ -30,3 +30,9 @@ Perform build of Project (from **PathToRepo/EpicStaff/src/**):
 ```
 docker-compose up --build
 ```
+
+---
+## Quick navigation
+[Previous step](<../wiki/Part1---Instruction-for-install-on-linux>)
+
+[Next step](<../wiki/Part3---Instruction-for-import-export-on-linux>)
