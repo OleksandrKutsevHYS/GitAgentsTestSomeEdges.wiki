@@ -21,3 +21,23 @@ Variables are used in multiple parts of the flow system:
 | In Project Node prompts, use **`{}`** to insert variables | Example: **`"Hello, {first_name}!"`** |
 | In Python code, always access values through **`variables.`** | Not by hardcoding\! |
 | Variables are global inside the flow | Once created, they can be used by any future node |
+
+---
+## **In this topic:**
+[Domain](<../wiki/Domain.md>)
+
+[Input Map](<../wiki/Input-Map.md>)
+
+[Output Variable Path](<../wiki/Output-Variable-Path.md>)
+
+[Passing variables between nodes](<../wiki/Passing-variables-between-nodes.md>)
+
+[Using variables in projects](<../wiki/Using-variables-in-projects.md>)
+
+[Variables in python code (main)](<../wiki/Variables-in-python-code-(main).md>)
+
+[File variables](<../wiki/File-variables.md>)
+
+[Organization-variables](<../wiki/organization-variables.md>)
+
+[Missing Variables](<../wiki/Missing-Variables.md>)

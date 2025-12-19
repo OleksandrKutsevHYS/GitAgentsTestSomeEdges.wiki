@@ -105,7 +105,12 @@
 - [[How to Start Talking to Your Agent|How-to-Start-Talking-to-Your-Agent]]
 - [[Requirements to Enable Voice Chat|Requirements-to-Enable-Voice-Chat]]
 
-## Guides
+## Import-Export
+- [[About Import-Export|About-Import-Export]]
+- [[Exporting flows|Exporting-flows]]
+- [[Importing flows|Importing-flows]]
+
+## GUIDES
 ### Cookbook For Flow Creation
 - [[Part1 - Instruction for install on linux|Part1---Instruction-for-install-on-linux]]
 - [[Part2 - Instruction for update on linux|Part2---Instruction-for-update-on-linux]]
@@ -113,8 +118,3 @@
 - [[Part4 - Create simple flow|Part4---Create-simple-flow]]
 - [[Part5 - Expanding the functionality of the Flow|Part5---Expanding-the-functionality-of-the-Flow]]
 - [[Part6 - Setup realtime agent with additional agent|Part6---Setup-realtime-agent-with-additional-agent]]
-
-## Import-Export
-- [[About Import-Export|About-Import-Export]]
-- [[Exporting flows|Exporting-flows]]
-- [[Importing flows|Importing-flows]]

@@ -19,3 +19,9 @@ To successfully create an agent, the following fields are **required**:
 To ensure the agent can actually perform tasks in a flow, you also need to assign an **LLM model** (under **Agent LLM**).
 
 All other fields are optional and can be customized later.
+
+---
+## **In this topic:**
+[Creating Agents via the Table View format](<../wiki/Creating-Agents-via-the-Table-View-format.md>)
+
+[Creating an Agent via the “Create Agent” Modal](<../wiki/Creating-an-Agent-via-the-Create-Agent-Modal.md>)

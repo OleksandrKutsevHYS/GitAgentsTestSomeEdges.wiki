@@ -18,3 +18,11 @@ Currently, only **project memory** is functional (agent memory is not yet active
 | Access | Available via “Memory” button during a flow run |
 | View/Edit | You can read or delete memory entries from the sidebar |
 | Types | Short-Term, Long-Term, Entity, User Memory |
+
+---
+## **In this topic:**
+[How to enable project memory](<../wiki/How-to-enable-project-memory.md>)
+
+[How to view memory during a flow run](<../wiki/How-to-view-memory-during-a-flow-run.md>)
+
+[Types of memory](<../wiki/Types-of-memory.md>)

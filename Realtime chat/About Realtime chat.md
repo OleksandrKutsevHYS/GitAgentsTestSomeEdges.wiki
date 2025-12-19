@@ -11,3 +11,11 @@ On this page, you will see **all agents you've created** in the system – the s
 ⚠️ **Only agents with a configured Realtime LLM model can respond in this chat.**
 
 ![image](../images/About_Realtime_chat_2.png)
+
+---
+## **In this topic:**
+[Requirements to Enable Voice Chat](<../wiki/Requirements-to-Enable-Voice-Chat.md>)
+
+[Additional Realtime Settings](<../wiki/Additional-Realtime-Settings.md>)
+
+[How to Start Talking to Your Agent](<../wiki/How-to-Start-Talking-to-Your-Agent.md>)

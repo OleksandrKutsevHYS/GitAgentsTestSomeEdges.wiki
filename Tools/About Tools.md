@@ -18,3 +18,15 @@
   * Interact with databases
 
 That’s where **tools** come in.
+
+---
+## **In this topic:**
+[Types of tools in the system](<../wiki/Types-of-tools-in-the-system.md>)
+
+[Built-in Tools](<../wiki/Built-in-Tools.md>)
+
+[Custom Tools](<../wiki/Custom-Tools.md>)
+
+[MCP tools](<../wiki/MCP-tools.md>)
+
+[Python Tool Configs](<../wiki/Python-Tool-Configs.md>)

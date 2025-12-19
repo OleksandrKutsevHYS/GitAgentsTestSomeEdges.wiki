@@ -8,3 +8,9 @@ It’s useful when:
 * The task needs confirmation or clarification from the user  
 * You want to ask questions and get open-ended responses  
 * A human decision is required before continuing
+
+---
+## **In this topic:**
+[How to enable Human Input](<../wiki/How-to-enable-Human-Input.md>)
+
+[What happens during execution](<../wiki/What-happens-during-execution.md>)
