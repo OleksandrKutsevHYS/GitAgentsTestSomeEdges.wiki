@@ -1,4 +1,4 @@
-<div style="text-align:center; font-size:12px; color:#080414; margin-top:20px;">
+<div style="text-align:center; font-size:12px; background-color:#080414; margin-top:20px;">
 
 ## **EpicStaff**
 
