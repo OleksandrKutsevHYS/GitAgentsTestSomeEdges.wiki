@@ -14,7 +14,7 @@
 ## Staff
 - [[About Staff|About-Staff]]
 - [[Creating Agents via the Table View format|Creating-Agents-via-the-Table-View-format]]
-- [[Creating an Agent via the “Create Agent” Modal|Creating-an-Agent-via-the-“Create-Agent”-Modal]]
+- [[Creating an Agent via the 'Create Agent' Modal|Creating-an-Agent-via-the-Create-Agent-Modal]]
 
 ## Projects + Tasks
 - [[About Projects and Tasks|About-Projects-and-Tasks]]
@@ -82,7 +82,7 @@
 ## Human Input
 - [[How to enable Human Input|How-to-enable-Human-Input]]
 - [[What happens during execution|What-happens-during-execution]]
-- [[What is Human Input|What-is-Human-Input]]
+- [[What is Human Input|About-Human-Input]]
 
 ## Knowledge
 - [[About knowledge|About-knowledge]]
