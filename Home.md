@@ -2,6 +2,7 @@
 Here you can find all information about the **EpicStaff** from how to perform basic actions to step-by-step guides.
 
 ## **Quick Navigation**
+
 - [[Installation Instructions|Installation-Instructions]]
 - [[Quickstart Setup (OpenAI)|Quickstart-Setup-(OpenAI)]]
 - [[About Staff|About-Staff]]
