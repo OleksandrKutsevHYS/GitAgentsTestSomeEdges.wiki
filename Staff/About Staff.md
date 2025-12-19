@@ -24,4 +24,4 @@ All other fields are optional and can be customized later.
 ## **In this topic:**
 [Creating Agents via the Table View format](<../wiki/Creating-Agents-via-the-Table-View-format.md>)
 
-[Creating an Agent via the Create Agent Modal](<../wiki/Creating-an-Agent-via-the-Create-Agent-Modal.md>)
+[Creating an Agent via the 'Create Agent' Modal](<../wiki/Creating-an-Agent-via-the-Create-Agent-Modal.md>)
