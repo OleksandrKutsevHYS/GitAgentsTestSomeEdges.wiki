@@ -21,8 +21,8 @@ Currently, only **project memory** is functional (agent memory is not yet active
 
 ---
 ## **In this topic:**
-[How to enable project memory](<../wiki/How-to-enable-project-memory.md>)
+[How to enable project memory](<../wiki/How-to-enable-project-memory>)
 
-[How to view memory during a flow run](<../wiki/How-to-view-memory-during-a-flow-run.md>)
+[How to view memory during a flow run](<../wiki/How-to-view-memory-during-a-flow-run>)
 
-[Types of memory](<../wiki/Types-of-memory.md>)
+[Types of memory](<../wiki/Types-of-memory>)

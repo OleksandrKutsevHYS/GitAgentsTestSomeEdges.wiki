@@ -14,8 +14,8 @@ On this page, you will see **all agents you've created** in the system – the s
 
 ---
 ## **In this topic:**
-[Requirements to Enable Voice Chat](<../wiki/Requirements-to-Enable-Voice-Chat.md>)
+[Requirements to Enable Voice Chat](<../wiki/Requirements-to-Enable-Voice-Chat>)
 
-[Additional Realtime Settings](<../wiki/Additional-Realtime-Settings.md>)
+[Additional Realtime Settings](<../wiki/Additional-Realtime-Settings>)
 
-[How to Start Talking to Your Agent](<../wiki/How-to-Start-Talking-to-Your-Agent.md>)
+[How to Start Talking to Your Agent](<../wiki/How-to-Start-Talking-to-Your-Agent>)

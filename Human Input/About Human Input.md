@@ -11,6 +11,6 @@ It’s useful when:
 
 ---
 ## **In this topic:**
-[How to enable Human Input](<../wiki/How-to-enable-Human-Input.md>)
+[How to enable Human Input](<../wiki/How-to-enable-Human-Input>)
 
-[What happens during execution](<../wiki/What-happens-during-execution.md>)
+[What happens during execution](<../wiki/What-happens-during-execution>)

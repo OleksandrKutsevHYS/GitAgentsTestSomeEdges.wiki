@@ -8,12 +8,12 @@ Before you can create tasks, you need to start by creating a project.
 
 ---
 ## **In this topic:**
-[Project Main Page](<../wiki/Project-Main-Page.md>)
+[Project Main Page](<../wiki/Project-Main-Page>)
 
-[Creating a Project](<../wiki/Creating-a-Project.md>)
+[Creating a Project](<../wiki/Creating-a-Project>)
 
-[Settings](<../wiki/Settings.md>)
+[Settings](<../wiki/Settings>)
 
-[Tasks](<../wiki/Tasks.md>)
+[Tasks](<../wiki/Tasks>)
 
-[Task Tools](<../wiki/Task-Tools.md>)
+[Task Tools](<../wiki/Task-Tools>)

@@ -12,14 +12,14 @@ Agents can be enhanced with external documents and data through **Knowledge Sour
 
 ---
 ## **In this topic:**
-[Create a Knowledge Collection](<../wiki/Create-a-Knowledge-Collection.md>)
+[Create a Knowledge Collection](<../wiki/Create-a-Knowledge-Collection>)
 
-[Chunking strategy](<../wiki/Chunking-strategy.md>)
+[Chunking strategy](<../wiki/Chunking-strategy>)
 
-[Managing files in collection](<../wiki/Managing-files-in-collection.md>)
+[Managing files in collection](<../wiki/Managing-files-in-collection>)
 
-[Assigning a knowledge source to an agent](<../wiki/Assigning-a-knowledge-source-to-an-agent.md>)
+[Assigning a knowledge source to an agent](<../wiki/Assigning-a-knowledge-source-to-an-agent>)
 
-[Knowledge Query](<../wiki/Knowledge-Query.md>)
+[Knowledge Query](<../wiki/Knowledge-Query>)
 
-[Chunk Extraction message](<../wiki/Chunk-Extraction-message.md>)
+[Chunk Extraction message](<../wiki/Chunk-Extraction-message>)

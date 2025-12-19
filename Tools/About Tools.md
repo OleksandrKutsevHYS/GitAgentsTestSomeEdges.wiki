@@ -21,12 +21,12 @@ That’s where **tools** come in.
 
 ---
 ## **In this topic:**
-[Types of tools in the system](<../wiki/Types-of-tools-in-the-system.md>)
+[Types of tools in the system](<../wiki/Types-of-tools-in-the-system>)
 
-[Built-in Tools](<../wiki/Built-in-Tools.md>)
+[Built-in Tools](<../wiki/Built-in-Tools>)
 
-[Custom Tools](<../wiki/Custom-Tools.md>)
+[Custom Tools](<../wiki/Custom-Tools>)
 
-[MCP tools](<../wiki/MCP-tools.md>)
+[MCP tools](<../wiki/MCP-tools>)
 
-[Python Tool Configs](<../wiki/Python-Tool-Configs.md>)
+[Python Tool Configs](<../wiki/Python-Tool-Configs>)

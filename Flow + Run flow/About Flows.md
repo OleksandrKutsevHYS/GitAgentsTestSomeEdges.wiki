@@ -9,6 +9,6 @@ Flows let you automate how agents and tools interact in your project. Think of i
 
 ---
 ## **In this topic:**
-[Running Flow](<../wiki/Running-Flow.md>)
+[Running Flow](<../wiki/Running-Flow>)
 
-[Execution Statuses](<../wiki/Execution-Statuses.md>)
+[Execution Statuses](<../wiki/Execution-Statuses>)
