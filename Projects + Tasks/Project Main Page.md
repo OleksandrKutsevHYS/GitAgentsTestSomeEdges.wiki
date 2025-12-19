@@ -38,6 +38,6 @@ Once you’ve added all the needed agents:
   * Click the **❌ cross** in the top-right corner of the card, or  
   * Click the **three dots** → **Delete**
 
-Read how to create and configure agents here: [Staff](<../Staff/About Staff.md>)
+Read how to create and configure agents here: [Staff](<../wiki/About-Staff.md>)
 
 ![image](../images/Project_Main_Page_2.png)

@@ -74,7 +74,7 @@ Each node has **its own settings**:
   * Set **variables** (e.g., pass data from one node to another)  
   * Rename the node (each node must have a **unique name**)
 
-We explain **variables** separately – but they let nodes exchange data and results. Here’s the page dedicated to [variables](<../variables/about variables.md>)
+We explain **variables** separately – but they let nodes exchange data and results. Here’s the page dedicated to [variables](<../wiki/about-variables.md>)
 
 ---
 

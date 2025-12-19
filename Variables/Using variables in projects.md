@@ -21,4 +21,4 @@ The system will replace **`{destination}`** with **`"Rome"`** automatically when
 * The variable was already defined in a previous node (like the Start Node)  
 * It is available under **`variables.destination`** in the flow
 
-More on how to create and launch project here: [Projects](<../Projects + Tasks/About Projects and Tasks.md>), [Flows](<../Flow + Run flow/About Flows.md>)
+More on how to create and launch project here: [Projects](<../wiki/About-Projects-and-Tasks.md>), [Flows](<../wiki/About-Flows.md>)

@@ -18,4 +18,4 @@ variables.my_result
 
 Now, a new variable with path **variables.`my_result.result`** will be available for the next nodes.
 
-More about nodes here: [Nodes](<../Nodes/About Nodes.md>)
+More about nodes here: [Nodes](<../wiki/About-Nodes.md>)

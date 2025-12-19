@@ -13,4 +13,4 @@
 
 These variables can now be used by all other nodes.
 
-More about nodes here: [Nodes](<../Nodes/About Nodes.md>)
+More about nodes here: [Nodes](<../wiki/About-Nodes.md>)

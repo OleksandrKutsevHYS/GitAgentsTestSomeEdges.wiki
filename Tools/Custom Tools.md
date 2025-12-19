@@ -134,4 +134,4 @@ Why it's useful: Defining description in JSON schema allows agent to better uder
 
    ![image](../images/Custom_Tools_5.png)
 
-Read how to create and configure agents here: [Staff](<../Staff/About Staff.md>)
+Read how to create and configure agents here: [Staff](<../wiki/About-Staff.md>)

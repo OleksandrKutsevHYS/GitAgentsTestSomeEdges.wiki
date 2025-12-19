@@ -32,7 +32,7 @@ name: Olivia
 * Only created when a user **types something manually** using a Human Input node.  
 * Stores whatever the user enters, so it can be referenced later.
 
-More about Human input here: [Human Input](<../Human Input/What is Human Input.md>)
+More about Human input here: [Human Input](<../wiki/What-is-Human-Input.md>)
 
 ## **Interacting with Memory**
 

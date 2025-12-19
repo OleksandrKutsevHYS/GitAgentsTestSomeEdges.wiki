@@ -13,4 +13,4 @@ Once your collection is ready:
 
 Now the agent will reference that collection during execution.
 
-Read how to create agents here: [Agents](<../staff/about staff.md>)
+Read how to create agents here: [Agents](<../wiki/about-staff.md>)
