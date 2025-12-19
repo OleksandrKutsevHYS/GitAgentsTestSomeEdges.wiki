@@ -20,4 +20,4 @@ Inside your Python code or project, you can now access the variable as:
 name
 ```
 
-More about nodes here: [Nodes](<../wiki/About-Nodes.md>)
+More about nodes here: [Nodes](<../wiki/About-Nodes>)

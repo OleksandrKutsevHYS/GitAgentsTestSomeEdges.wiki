@@ -2,7 +2,7 @@
 
 This section lets you configure project-level execution options:
 
-* **Memory** – Enable/disable short-term memory during flow run. You can read more about memory here: [Memory](<../wiki/About-Memory.md>)  
+* **Memory** – Enable/disable short-term memory during flow run. You can read more about memory here: [Memory](<../wiki/About-Memory>)  
 * **Process Type** – Choose between **Sequential** (supported) or **Hierarchical** (not yet supported).  
 * **Cache** – Enable response caching.  
 * **Max Requests Per Minute (1–50)** – Controls the request limit across all agents during execution.  

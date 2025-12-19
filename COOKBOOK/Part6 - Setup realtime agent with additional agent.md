@@ -18,7 +18,7 @@ If you've used **'quickstart'** feature, all these models were created automatic
 If there are no such models, you can create them in next steps:
 
 #### **Realtime Model**
-Voice models are used for **speech synthesis** (e.g. if your agent speaks aloud in a real-time chat). It can be automatically added if using quckstart option. (View Step 1 of [previous part of guide](<../wiki/Part4---Create-simple-flow.md>)). If there is no such model in system, it can be added separately: 
+Voice models are used for **speech synthesis** (e.g. if your agent speaks aloud in a real-time chat). It can be automatically added if using quckstart option. (View Step 1 of [previous part of guide](<../wiki/Part4---Create-simple-flow>)). If there is no such model in system, it can be added separately: 
 1. Open settings menu
 2. Switch to **Voice Models tab**
 3. Click the ‘+Add’ button on the LLM Voice tab  
@@ -42,7 +42,7 @@ To make the realtime agent able to be used, you also need to assign created in R
 ---
 
 ### **3\. Set up knowledge source**
-Next step - provide to agent the data that it will use when answering users' questions. This can be done in the same way as was described in [Part 4.3](<../wiki/Part4---Create-simple-flow.md>):
+Next step - provide to agent the data that it will use when answering users' questions. This can be done in the same way as was described in [Part 4.3](<../wiki/Part4---Create-simple-flow>):
 1. Create on your local machine file that contains FAQ
 
     For example, next JSON file: 

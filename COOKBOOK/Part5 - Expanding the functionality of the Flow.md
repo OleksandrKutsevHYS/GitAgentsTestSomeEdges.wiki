@@ -1,6 +1,6 @@
 # **Part 5 - Expanding the functionality of the Flow**
 
-This guide will help you to expand the functionality of flow, created in [previous step](<../wiki/Part4---Create-simple-flow.md>). 
+This guide will help you to expand the functionality of flow, created in [previous step](<../wiki/Part4---Create-simple-flow>). 
 According to already implemented logic, the flow will be updgraded with next steps (**highlighted**):
 1) **possibility to launch flow by webhook trigger**
 
@@ -66,7 +66,7 @@ For better maintainability of flow all reusable or editable part of prompts shou
 ### **3\. Create knowledge collection**
 Agents can be enhanced with external documents and data through **Knowledge Sources**, allowing them to reference structured or unstructured information **before generating responses**. This is especially helpful for giving agents access to domain-specific materials, manuals, reports, or other context that they weren’t trained on.
 
-Embedding model is required to create knowledge collection. It can be automatically added if using quckstart option. (View Step 1 of [previous part of guide](<../wiki/Part4---Create-simple-flow.md>)). If there is no such model in system, it can be added separately: 
+Embedding model is required to create knowledge collection. It can be automatically added if using quckstart option. (View Step 1 of [previous part of guide](<../wiki/Part4---Create-simple-flow>)). If there is no such model in system, it can be added separately: 
 1. Open settings menu
 2. Open Embedding Models tab
 3. Click the ‘+Add’ button on the Embedding Models tab  

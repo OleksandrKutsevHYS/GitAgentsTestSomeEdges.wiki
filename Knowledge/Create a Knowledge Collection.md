@@ -13,7 +13,7 @@ To add a knowledge source:
 * **Embedding Model** (mandatory): Choose the embedding model used to vectorize the content (this determines how the system "understands" and retrieves relevant chunks of your documents).  
 * Choose strategy, chunk size and chunk overlap parameters 
 
-Find out how to create an embedding model here: [LLMs](<../wiki/How-to-set-up-models-(Required-step).md>)
+Find out how to create an embedding model here: [LLMs](<../wiki/How-to-set-up-models-(Required-step)>)
 
 * **Upload Files**:  
    Select one or more files to include in the collection.  

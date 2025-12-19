@@ -6,7 +6,7 @@ The **Realtime Chat** page allows you to talk to your agents **via voice or text
 
 ### **Agents Displayed**
 
-On this page, you will see **all agents you've created** in the system – the same ones listed in your **Staff Table**. (Read how to create and configure agents here: [Staff](<../wiki/About-Staff.md>))
+On this page, you will see **all agents you've created** in the system – the same ones listed in your **Staff Table**. (Read how to create and configure agents here: [Staff](<../wiki/About-Staff>))
 
 ⚠️ **Only agents with a configured Realtime LLM model can respond in this chat.**
 

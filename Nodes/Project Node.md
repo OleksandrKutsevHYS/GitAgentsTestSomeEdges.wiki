@@ -45,4 +45,4 @@ variables.recommendations
 
 in the **Output variable path**, then the output will be saved and can be used in later nodes.
 
-You can find a detailed explanation about variables here: [Variables](<../wiki/About-Variables.md>)
+You can find a detailed explanation about variables here: [Variables](<../wiki/About-Variables>)

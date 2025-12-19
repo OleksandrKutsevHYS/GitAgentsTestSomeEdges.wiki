@@ -21,7 +21,7 @@ When you add a Python Node, you’ll see these fields:
 | Output variable path | Where the result will be stored as a flow variable |
 | Libraries | Python libraries your code needs. Press Enter/+ after typing each |
 
-You can find a detailed explanation about variables here: [Variables](<../wiki/About-Variables.md>)
+You can find a detailed explanation about variables here: [Variables](<../wiki/About-Variables>)
 
 ---
 

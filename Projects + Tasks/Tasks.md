@@ -40,7 +40,7 @@ Tasks **cannot run without an agent**, but agents without tasks are allowed.
 1) Double-click the **agent cell** in the row of the desired task.  
 2) Select an agent from the dropdown list (it only shows agents added to the project).
 
-Find out more about how to pass variables through tasks here: [Variables](<../wiki/About-Variables.md>)
+Find out more about how to pass variables through tasks here: [Variables](<../wiki/About-Variables>)
 
 ![image](../images/Tasks_4.png)
 
@@ -48,12 +48,12 @@ Find out more about how to pass variables through tasks here: [Variables](<../wi
 
 * **Human Input** – If checked, the flow will pause and wait for user input at this step.
 
-Read more about Human input here: [Human Input](<../wiki/How-to-enable-Human-Input.md>)
+Read more about Human input here: [Human Input](<../wiki/How-to-enable-Human-Input>)
 
 ![image](../images/Tasks_5.png)
 
-* **Knowledge Query** – Knowledge qeury that agent will use to extract [Knowledge Chunks](<../wiki/About-knowledge.md>)
-* **Task Tools** – Tools specified for current task. [Learn More](<../wiki/About-Tools.md>)
+* **Knowledge Query** – Knowledge qeury that agent will use to extract [Knowledge Chunks](<../wiki/About-knowledge>)
+* **Task Tools** – Tools specified for current task. [Learn More](<../wiki/About-Tools>)
 
 ### **Advanced task settings:**
 

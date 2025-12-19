@@ -38,7 +38,7 @@ This column shows which AI models are assigned to the agent. It may contain two 
 
 • Realtime Models — optional models that enable **real-time voice conversations** with the agent.
 
-To find out more about setting up LLMs go here: [LLMs configurations](<../wiki/How-to-set-up-models-(Required-step).md>)
+To find out more about setting up LLMs go here: [LLMs configurations](<../wiki/How-to-set-up-models-(Required-step)>)
 
 ![image](../images/Creating_Agents_via_the_Table_View_format_3.png)![image](../images/Creating_Agents_via_the_Table_View_format_4.png)
 
@@ -54,7 +54,7 @@ This column defines the **capabilities** the agent can use to perform its tasks.
 
 *How to use:* You can assign one or more tools to an agent using a dropdown or tool selector. Make sure the tools are relevant to the agent’s role and goal.
 
-Read how to create and manage tools here: [Tools](<../wiki/About-Tools.md>)
+Read how to create and manage tools here: [Tools](<../wiki/About-Tools>)
 
 ![image](../images/Creating_Agents_via_the_Table_View_format_5.png)![image](../images/Creating_Agents_via_the_Table_View_format_6.png)
 
@@ -69,12 +69,12 @@ Useful if you want to separate general reasoning from function execution.
 
 ![image](../images/Creating_Agents_via_the_Table_View_format_7.png)
 
-To find out more about setting up LLMs go here: [LLMs configurations](<../wiki/How-to-set-up-models-(Required-step).md>)
+To find out more about setting up LLMs go here: [LLMs configurations](<../wiki/How-to-set-up-models-(Required-step)>)
 
 ### **Knowledge Source** 
 
 Choose the data source the agent should rely on during execution — e.g., web search, internal docs, or no external knowledge.  
-Read how to create knowledge source here: [Knowledge](<../wiki/About-knowledge.md>)
+Read how to create knowledge source here: [Knowledge](<../wiki/About-knowledge>)
 
 ![image](../images/Creating_Agents_via_the_Table_View_format_8.png)
 

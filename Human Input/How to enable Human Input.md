@@ -13,4 +13,4 @@ Human Input can only be activated **per task**.
  **This is the only way to activate Human Input.**  
  If the checkbox isn’t enabled, the task will run without asking the user.
 
-More on how to create and launch a project here: [Projects](<../wiki/about-projects-and-tasks.md>), [Flows](<../wiki/about-flows.md>)
+More on how to create and launch a project here: [Projects](<../wiki/about-projects-and-tasks>), [Flows](<../wiki/about-flows>)

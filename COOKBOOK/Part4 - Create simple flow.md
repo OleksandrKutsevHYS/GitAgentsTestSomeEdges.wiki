@@ -137,7 +137,7 @@ Start -> Python node -> Project node (for created in previous steps project) -> 
 
 #### **Define domain variables:**
 Inside **Domain** or **Start Node** you can define initial set ov variables that will be used inside your flow. 
-In this case, in variables will be stored relative path (according to specified during [Installation](<../wiki/Part1---Instruction-for-install-on-linux.md>) savefiles directory) to file with draft for posts. For example, if file is stored within **savefiles** and named 'my_posts_template.md', domain variables JSON must be next:
+In this case, in variables will be stored relative path (according to specified during [Installation](<../wiki/Part1---Instruction-for-install-on-linux>) savefiles directory) to file with draft for posts. For example, if file is stored within **savefiles** and named 'my_posts_template.md', domain variables JSON must be next:
 ```
 {
   "file_path": "my_posts_template.md"

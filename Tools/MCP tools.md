@@ -36,4 +36,4 @@ You can create configurations for connecting MCP tools to agent.
 
 ![image](../images/MCP_Tools_3.png)
 
-Read how to create and configure agents here: [Staff](<../wiki/About-Staff.md>)
+Read how to create and configure agents here: [Staff](<../wiki/About-Staff>)
