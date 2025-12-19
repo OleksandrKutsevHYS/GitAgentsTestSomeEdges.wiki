@@ -8,7 +8,7 @@ Here you can find all information about the **EpicStaff** from how to perform ba
 - [[About Projects and Tasks|About-Projects-and-Tasks]]
 - [[About Tools|About-Tools]]
 - [[About Flows|About-Flows]]
-- [[Run session API|Run-session-API]]
+- [Run session API](<../wiki/Run-session-API>)
 - [[About Nodes|About-Nodes]]
 - [[About Variables|About-Variables]]
 - [[About Human Input|About-Human-Input]]
