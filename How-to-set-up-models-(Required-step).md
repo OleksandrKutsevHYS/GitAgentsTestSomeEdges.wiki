@@ -12,6 +12,6 @@ Before you can use agents, flows, tools, or any intelligent features — you **m
 * Voice Models  
 * Quickstart
 
-![alt text](https://github.com/OleksandrKutsevHYS/EpicStaff-resources/raw/main/images/cookbook_1_1.png "Logo Title Text 1")
+![alt text](https://github.com/OleksandrKutsevHYS/EpicStaff-resources/main/images/cookbook_1_1.png "Logo Title Text 1")
 
 These tabs are where you **create and manage all the models** needed in your system.
