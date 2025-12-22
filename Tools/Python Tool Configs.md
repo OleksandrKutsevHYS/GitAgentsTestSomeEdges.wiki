@@ -13,12 +13,12 @@ You can create configuratons for custom python tools.
 - **Configurations** (completed configurations for tool that includes all specified fiedls)  
 - **Fields** (fields (input parameters) for tool)
 
-![tabs](../images/PythonToolConfigs_1.png)
+![tabs](https://github.com/EpicStaff/EpicStaff-resources/blob/main/wiki-images/PythonToolConfigs_1.png)
 
 #### **Creating fields**
 To start creating new field click on **\+** button on 'fiedls tab'
 
-![fields](../images/PythonToolConfigs_2.png)
+![fields](https://github.com/EpicStaff/EpicStaff-resources/blob/main/wiki-images/PythonToolConfigs_2.png)
 
 Configuration-field creation form contains next fields:
 | Field | Description |
@@ -32,7 +32,7 @@ Configuration-field creation form contains next fields:
 #### **Creating configurations**
 To start creating new field click on **\+** button on 'fiedls tab'
 
-![configs](../images/PythonToolConfigs_3.png)
+![configs](https://github.com/EpicStaff/EpicStaff-resources/blob/main/wiki-images/PythonToolConfigs_3.png)
 
 Configuration-field creation form contains next fields:
 | Field | Description |

@@ -2,7 +2,7 @@
 
 Built-in tools are ready-made tools available in the system. They are grouped by categories (e.g., Search, Text Processing, Communication, etc.) and can be attached to agents to extend their capabilities.
 
-![image](../images/Built-in_Tools_1.png)
+![image](https://github.com/EpicStaff/EpicStaff-resources/blob/main/wiki-images/Built-in_Tools_1.png)
 
 ### **Tool Configurations**
 
@@ -14,14 +14,14 @@ Some tools require additional setup through configurations.
 2. Click the **“Configure”** button that appears.  
 3. A configuration form will open
 
-   ![image](../images/Built-in_Tools_2.png)
+   ![image](https://github.com/EpicStaff/EpicStaff-resources/blob/main/wiki-images/Built-in_Tools_2.png)
 
 #### **The configuration form includes:**
 
 - **A name for the configuration** (required for all tools)  
 - **Additional parameters** (varies by tool)
 
-  ![image](../images/Built-in_Tools_3.png)
+  ![image](https://github.com/EpicStaff/EpicStaff-resources/blob/main/wiki-images/Built-in_Tools_3.png)
 
 ⚠️Fields with a **(?) symbol** have tooltips — hover to read a short explanation.
 
@@ -50,7 +50,7 @@ Some tools require additional setup through configurations.
 5. If the tool has at least one saved configuration, a **dropdown menu** will appear.  
 6. Select the configuration by name — and it will be assigned to the agent and save the selection.
 
-![image](../images/Built-in_Tools_4.png)
+![image](https://github.com/EpicStaff/EpicStaff-resources/blob/main/wiki-images/Built-in_Tools_4.png)
 ---
 
 ### **Disabling Tools**
@@ -62,4 +62,4 @@ You can temporarily **disable** any tool by using the toggle switch that appears
 
 This is useful if a tool is deprecated, not needed for now, or under testing.
 
-![image](../images/Built-in_Tools_5.png)
+![image](https://github.com/EpicStaff/EpicStaff-resources/blob/main/wiki-images/Built-in_Tools_5.png)

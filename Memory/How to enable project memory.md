@@ -3,7 +3,7 @@
 1. Go to a specific **Project page**  
 2. Open **Settings**  
 3. Toggle the switch to **enable memory**  
-   **![image](../images/How_to_enable_project_memory.png)**
+   **![image](https://github.com/EpicStaff/EpicStaff-resources/blob/main/wiki-images/How_to_enable_project_memory.png)**
 
 Once enabled, memory will automatically work during each **flow run** of that project.
 

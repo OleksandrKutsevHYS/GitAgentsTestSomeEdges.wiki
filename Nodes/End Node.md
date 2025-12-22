@@ -70,7 +70,7 @@ def main(start\_number: int) \-\> dict:
 
 ### **UI Representation**
 
-### **![image](../images/End_Node.png)**
+### **![image](https://github.com/EpicStaff/EpicStaff-resources/blob/main/wiki-images/End_Node.png)**
 
 ### **API Results**
 

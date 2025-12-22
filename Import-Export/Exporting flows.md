@@ -2,7 +2,7 @@
 
 Flow export can be performed by selecting **Export** option from context menu of flow:
 
-![image](../images/Exporting_Flows.png)
+![image](https://github.com/EpicStaff/EpicStaff-resources/blob/main/wiki-images/Exporting_Flows.png)
 
 The exported JSON file will be downloaded on your device.
 

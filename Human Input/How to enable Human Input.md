@@ -8,7 +8,7 @@ Human Input can only be activated **per task**.
 2. Find the **row** with the task you want to enable Human Input for  
 3. Check the box next to **“Human Input”** in that row  
    Once checked, this task will now wait for user input when triggered in a flow  
-   ![image](../images/How_to_enable_Human_Input.png)
+   ![image](https://github.com/EpicStaff/EpicStaff-resources/blob/main/wiki-images/How_to_enable_Human_Input.png)
 
  **This is the only way to activate Human Input.**  
  If the checkbox isn’t enabled, the task will run without asking the user.

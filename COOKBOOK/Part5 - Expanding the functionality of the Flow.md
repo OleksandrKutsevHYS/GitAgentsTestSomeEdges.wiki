@@ -78,7 +78,7 @@ To add a knowledge source:
 1. Go to the **Knowledge Sources** tab.  
 2. Click **\+ New Collection** (top right).
 
-   ![image](../images/Cookbook_5_1.png)
+   ![image](https://github.com/EpicStaff/EpicStaff-resources/blob/main/wiki-images/Cookbook_5_1.png)
 
 3. Set **Collection Name** (mandatory): Give your collection a clear, descriptive title.  
 4. Set **Embedding Model** (mandatory): Choose the embedding model used to vectorize the content (this determines how the system "understands" and retrieves relevant chunks of your documents).  
@@ -91,7 +91,7 @@ To add a knowledge source:
    Select one or more files to include in the collection.  
    **Allowed file types**: `PDF`, `CSV`, `DOCX`, `TXT`, `JSON`, `HTML`.
 
-![image](../images/Cookbook_5_2.png)
+![image](https://github.com/EpicStaff/EpicStaff-resources/blob/main/wiki-images/Cookbook_5_2.png)
 
 #### **Assign knowledge to agent**
 Agent, with assigned collection will always refer to data stored in it. To make the flow more accurate and avoid unnecessary knowledge extractions, its recommended to create separate agent with knowledge.
@@ -176,12 +176,12 @@ Content to proceed: {content}
 9. Open settings for task 2 by clicking on **gear** icon
 10. Under section **Task Context** set checkbox for task 1 (edit content). This will allow current task use the output from previous task as context.
 
-![image](../images/Cookbook_5_3.png)
+![image](https://github.com/EpicStaff/EpicStaff-resources/blob/main/wiki-images/Cookbook_5_3.png)
 ---
 
 ### **5\. Update flow logic**
 Next step is to update existing flow according to new logic. Go to create in previous step flow and build it as shown on screenshot:
-![image](../images/Cookbook_5_4.png)
+![image](https://github.com/EpicStaff/EpicStaff-resources/blob/main/wiki-images/Cookbook_5_4.png)
 
 #### **Set up webhook trigger:**
 1. Click on webhook node to start editing it
@@ -205,7 +205,7 @@ Before setting up **decision table** or **conditional edge** nodes it is recomme
 
 #### **Set up decision table:**
 Click on decision table to edit it. Make a set up as shown on screenshot below:
-![image](../images/Cookbook_5_5.png)
+![image](https://github.com/EpicStaff/EpicStaff-resources/blob/main/wiki-images/Cookbook_5_5.png)
 1. Set **Default Next Node** and **Error Next Node** to call **file_extract**
 2. Create condition group
 3. Set expression to 
@@ -355,7 +355,7 @@ You can still launch flow manually by clicking **'Run'** button. As was already 
 #### **Launch with CURL**
 This flow now also can be launched with webhook. You can open webhook node and copy link to your endpoint from it:
 
-![image](../images/Cookbook_5_6.png)
+![image](https://github.com/EpicStaff/EpicStaff-resources/blob/main/wiki-images/Cookbook_5_6.png)
 
 To test it you can write simple curl command and provide to it expoected trigger payload (that will be used as initial post data):
 ```

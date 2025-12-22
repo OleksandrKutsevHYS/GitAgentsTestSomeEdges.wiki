@@ -48,7 +48,7 @@ Open 'Agents page'. Using table view or agent creation form, create new agent by
 
 To make the agent able to be used, you also need to assign created in previous step LLM to it. This can be done by double-clicking on 'LLM Models' cell and selecting necessary model from list.
 
-![image](../images/cookbook_4_1.png)
+![image](https://github.com/EpicStaff/EpicStaff-resources/blob/main/wiki-images/Cookbook_4_1.png)
 ---
 
 ### **3\. Create project**
@@ -82,7 +82,7 @@ Open project page by clicking on card of previously created project. Next step -
 4. Type the name (or part of the name) to filter the list.  
 5. Click the ➕ plus icon in the top-right corner of the agent’s card to add it.
 
-![image](../images/cookbook_4_2.png)
+![image](https://github.com/EpicStaff/EpicStaff-resources/blob/main/wiki-images/Cookbook_4_2.png)
 
 Adding agent inside the project will allow you to assign it to tasks in future. Agents that are not in project can not be assigned.
 
@@ -117,7 +117,7 @@ Agent itself can not perform actions (such as creating files or basically intera
 2. Switch to **'Custom Tools'** tab
 3. Select **'Create File Tool'** for the task and confirm selection
 
-![image](../images/cookbook_4_3.png)
+![image](https://github.com/EpicStaff/EpicStaff-resources/blob/main/wiki-images/Cookbook_4_3.png)
 ---
 
 
@@ -133,7 +133,7 @@ Once flow is created, open it page. Using RMB you can open nodes menu. Click on 
 #### Create next pipeline:
 Start -> Python node -> Project node (for created in previous steps project) -> End node
 
-![image](../images/cookbook_4_4.png)
+![image](https://github.com/EpicStaff/EpicStaff-resources/blob/main/wiki-images/Cookbook_4_4.png)
 
 #### **Define domain variables:**
 Inside **Domain** or **Start Node** you can define initial set ov variables that will be used inside your flow. 
@@ -189,7 +189,7 @@ In this case, returned result (raw_text) will be saved as variables.raw_text and
 ```
 Doing this will allow you to pass 'raw_text' variable inside tasks by wrapping it with **{}**:
 
-![image](../images/cookbook_4_5.png)
+![image](https://github.com/EpicStaff/EpicStaff-resources/blob/main/wiki-images/Cookbook_4_5.png)
 
 Create **output variable path** to store the result from node:
 ```
@@ -213,7 +213,7 @@ Where:
 Before running, you **must save** your flow:
 
 1. Click **Save** (top right corner)  
-   ![image](../images/cookbook_4_6.png)   
+   ![image](https://github.com/EpicStaff/EpicStaff-resources/blob/main/wiki-images/Cookbook_4_6.png)  
 2. Then click **Run**
 
 You will be redirected to the **Run Session Page**, where you can watch your flow execute live.
@@ -228,10 +228,10 @@ As your flow runs:
       * The **query**  
       * The **tool output**  
     * Final result or decision
-![image](../images/cookbook_4_7.png)
+![image](https://github.com/EpicStaff/EpicStaff-resources/blob/main/wiki-images/Cookbook_4_7.png)
 
 Also, as **Create File Tool** was used, file with result of agent's work was created according to provided instruction and can be found inside **savefiles** directory:
-![image](../images/cookbook_4_8.png)
+![image](https://github.com/EpicStaff/EpicStaff-resources/blob/main/wiki-images/Cookbook_4_8.png)
 
 ---
 ## Quick navigation

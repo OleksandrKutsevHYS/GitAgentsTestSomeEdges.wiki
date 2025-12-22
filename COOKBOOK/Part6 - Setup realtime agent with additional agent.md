@@ -67,13 +67,13 @@ Next step - provide to agent the data that it will use when answering users' que
 
 ### **4\. Set up realtime agent**
 To set up realtime agent, you need to open **'Chats'** page. Here all available in system agents will be listed. Before starting to use realtime agent, you need to finish it setup.
-![image](../IMAGES/Cookbook_6_1.png)
+![image](https://github.com/EpicStaff/EpicStaff-resources/blob/main/wiki-images/Cookbook_6_1.png)
 
 Click on **'gear'** icon in front of agent to open it settings. From dropdowns select:
 1. Voice (sets the voice that the AI agent will use when speaking. Different voices have different characteristics and accents)
 2. Transcription model that will be used in this agent
 
-![image](../IMAGES/Cookbook_6_2.png)
+![image](https://github.com/EpicStaff/EpicStaff-resources/blob/main/wiki-images/Cookbook_6_2.png)
 
 Set up other fields:
 | Field | Description |
@@ -92,12 +92,12 @@ Once the LLM and transcription settings are configured:
 1. **Allow microphone access** in your browser when prompted  
 2. Select the agent you want to talk to  
 3. Click **Start Speaking**  
-   ![image](../IMAGES/Cookbook_6_3.png)
+   ![image](https://github.com/EpicStaff/EpicStaff-resources/blob/main/wiki-images/Cookbook_6_3.png)
 4. Make any question that refers provided FAQ file
 5. Use **wake word** to make agent start to talk
 6. Use **stop word** to stop agent to answer
 
-![image](../IMAGES/Cookbook_6_6.png)
+![image](https://github.com/EpicStaff/EpicStaff-resources/blob/main/wiki-images/Cookbook_6_6.png)
 ---
 
 ### **Chat Interface Controls**
@@ -111,9 +111,9 @@ During the chat session, you’ll see:
 | **Keyboard** | Click to type a message instead of speaking |
 | **X (Close Chat)** | Ends the conversation – **all messages will be lost** |
 
-![image](../IMAGES/Cookbook_6_4.png)
+![image](https://github.com/EpicStaff/EpicStaff-resources/blob/main/wiki-images/Cookbook_6_4.png)
 
-![image](../IMAGES/Cookbook_6_5.png)
+![image](https://github.com/EpicStaff/EpicStaff-resources/blob/main/wiki-images/Cookbook_6_5.png)
 
 ⚠️ **Note**: Realtime chats are **not saved**. Once the session is closed, all messages are gone.
 

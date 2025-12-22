@@ -4,7 +4,7 @@ Staff in EpicStaff are your workers, agents — virtual helpers, who will bring 
 
 When you open the Agents page, you'll see a table listing all the agents in your project. Each **row** represents a separate **agent**. Each **column** contains a specific property of the agent, which you can edit directly in the table by **doubleclicking** the cell you want to modify.
 
-![image](../images/About_Staff.png)
+![image](https://github.com/EpicStaff/EpicStaff-resources/blob/main/wiki-images/About_Staff.png)
 
 There are **two ways to create and manage agents**:
 

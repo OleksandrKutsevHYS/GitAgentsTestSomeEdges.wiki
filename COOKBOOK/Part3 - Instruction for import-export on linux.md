@@ -37,7 +37,7 @@ You can export JSON files containing data of your agents, flows or tools and lat
 
 Flow export can be performed by selecting Export option from context menu of flow:
 
-![image](../images/cookbook_3_1.png)
+![image](https://github.com/EpicStaff/EpicStaff-resources/blob/main/wiki-images/Cookbook_3_1.png)
 
 The exported JSON file will be downloaded on your device.
 
@@ -54,7 +54,7 @@ To import flow you need to do next steps:
 1. Open flows page  
 2. Click import button
 
-![image](../images/cookbook_3_2.png)
+![image](https://github.com/EpicStaff/EpicStaff-resources/blob/main/wiki-images/Cookbook_3_2.png)
 
 3. Use file selector to choose import JSON  
 4. Confirm file upload

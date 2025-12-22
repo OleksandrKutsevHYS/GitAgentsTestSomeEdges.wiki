@@ -17,4 +17,4 @@ Once a file is uploaded, you’ll configure how it’s broken down ("chunked") f
 3. **Chunk Overlap** –  Number of tokens/chars that repeat between chunks. Prevents splitting mid-sentence or mid-paragraph.  
    ⚠️ Must be smaller than chunk size.
 
-![image](../images/Chunking_strategy.png)
+![image](https://github.com/EpicStaff/EpicStaff-resources/blob/main/wiki-images/Chunking_strategy.png)

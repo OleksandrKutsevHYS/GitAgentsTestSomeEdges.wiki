@@ -1,7 +1,7 @@
 ## **Knowledge Query**
 
 You can set up knowledge query for the task to make knowledge extraction more accurate. To do it, input knowledge query in cell near associated task:
-![image](../images/Knowledge_Query.png)
+![image](https://github.com/EpicStaff/EpicStaff-resources/blob/main/wiki-images/Knowledge_Query.png)
 
 ### How it works:
 * If knowledge source is assigned to agent or crew, agent will try to extract chunks from it according to context of task

@@ -7,4 +7,4 @@ When your project is running in a flow (on the **Run Session Page**):
 
 This opens a **sidebar panel** showing the memory contents for that session.
 
-![image](../images/How_to_view_memory_during_a_flow_run.png)
+![image](https://github.com/EpicStaff/EpicStaff-resources/blob/main/wiki-images/How_to_view_memory_during_a_flow_run.png)

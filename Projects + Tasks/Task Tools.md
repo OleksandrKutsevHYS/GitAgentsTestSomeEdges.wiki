@@ -16,4 +16,4 @@ Task tool can be added in next steps:
     * Can be selected built-in/custom/MCP tools
 4. Confirm selection
 
-![image](../images/Task_Tools.png)
+![image](https://github.com/EpicStaff/EpicStaff-resources/blob/main/wiki-images/Task_Tools.png)

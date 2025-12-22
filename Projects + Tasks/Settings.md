@@ -10,4 +10,4 @@ This section lets you configure project-level execution options:
 * **Similarity Threshold:** value to filter out collection chunks that aren't "similar enough" to a given query.  
   * Agent’s similarity threshold and search limit are in priority. If they are **null**, crew’s values will be used.
 
-![image](../images/Settings.png)
+![image](https://github.com/EpicStaff/EpicStaff-resources/blob/main/wiki-images/Settings.png)

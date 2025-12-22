@@ -13,6 +13,7 @@ Each flow is made up of **nodes**, which are the building blocks of automation. 
 * Audio Extractor Node
 * Webhook Trigger Node
 * Subflow Node
+* Web Scraper Node
 * End Node
 
 ---
@@ -36,6 +37,8 @@ Each flow is made up of **nodes**, which are the building blocks of automation. 
 [Webhook_User_Guide](<../wiki/Webhook_User_Guide>)
 
 [Subflow Node](<../wiki/Subflow-Node>)
+
+[Web Scraper Node](<../wiki/Web-Scraper-Node>)
 
 [End Node](<../wiki/End-Node>)
 

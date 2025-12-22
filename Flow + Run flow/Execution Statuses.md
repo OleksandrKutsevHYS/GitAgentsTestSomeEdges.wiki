@@ -2,7 +2,7 @@
 
 At the top of the run screen, you’ll see the **flow status**:
 
-![image](../images/Execution_Statuses.png)
+![image](https://github.com/EpicStaff/EpicStaff-resources/blob/main/wiki-images/Execution_Statuses.png)
 
 * **Completed** – Flow finished successfully  
 * **Running** – Flow is actively executing  

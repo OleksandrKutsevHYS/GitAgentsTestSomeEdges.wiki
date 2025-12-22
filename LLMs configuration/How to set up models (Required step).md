@@ -12,6 +12,6 @@ Before you can use agents, flows, tools, or any intelligent features — you **m
 * Voice Models  
 * Quickstart
 
-![alt text](https://github.com/EpicStaff/EpicStaff-resources/blob/main/wiki-images/About_Realtime_chat_1.png)
+![image](https://github.com/EpicStaff/EpicStaff-resources/blob/main/wiki-images/How_to_set_up_models_(Required_step).png)
 
 These tabs are where you **create and manage all the models** needed in your system.

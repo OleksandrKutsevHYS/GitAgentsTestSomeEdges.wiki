@@ -18,7 +18,7 @@ Below is a breakdown of each column and its purpose:
 *Why it matters:* This helps the system build more human-like, context-aware reasoning by imagining the agent as a “character.”  
 *Example:* “A former travel agent who now uses AI to help people plan trips faster and smarter.”
 
-![image](../images/Creating_Agents_via_the_Table_View_format_1.png)
+![image](https://github.com/EpicStaff/EpicStaff-resources/blob/main/wiki-images/Creating_Agents_via_the_Table_View_format_1.png)
 
 ### 
 
@@ -28,7 +28,7 @@ Below is a breakdown of each column and its purpose:
 *How to use it:* If checked, the agent can decide to pass on subtasks to other agents in the system or call other agents for help while performing its task.  
 *When to enable:* Useful for agents responsible for complex tasks (e.g., “Trip Planner” can delegate hotel search to another agent).
 
-![image](../images/Creating_Agents_via_the_Table_View_format_2.png)
+![image](https://github.com/EpicStaff/EpicStaff-resources/blob/main/wiki-images/Creating_Agents_via_the_Table_View_format_2.png)
 
 ### **LLMs (Language Models)**
 
@@ -40,7 +40,7 @@ This column shows which AI models are assigned to the agent. It may contain two 
 
 To find out more about setting up LLMs go here: [LLMs configurations](<../wiki/How-to-set-up-models-(Required-step)>)
 
-![image](../images/Creating_Agents_via_the_Table_View_format_3.png)![image](../images/Creating_Agents_via_the_Table_View_format_4.png)
+![image](https://github.com/EpicStaff/EpicStaff-resources/blob/main/wiki-images/Creating_Agents_via_the_Table_View_format_3.png)![image](https://github.com/EpicStaff/EpicStaff-resources/blob/main/wiki-images/Creating_Agents_via_the_Table_View_format_4.png)
 
 ### **Tools**
 
@@ -56,7 +56,7 @@ This column defines the **capabilities** the agent can use to perform its tasks.
 
 Read how to create and manage tools here: [Tools](<../wiki/About-Tools>)
 
-![image](../images/Creating_Agents_via_the_Table_View_format_5.png)![image](../images/Creating_Agents_via_the_Table_View_format_6.png)
+![image](https://github.com/EpicStaff/EpicStaff-resources/blob/main/wiki-images/Creating_Agents_via_the_Table_View_format_5.png)![image](https://github.com/EpicStaff/EpicStaff-resources/blob/main/wiki-images/Creating_Agents_via_the_Table_View_format_6.png)
 
 At the end of each agent row, you'll find a **gear icon** ⚙️. Clicking it opens a panel with **advanced configuration options** for the selected agent. These settings allow fine-tuning of how the agent behaves during execution.
 
@@ -67,7 +67,7 @@ Here’s what you’ll find inside:
 Select which language model should be used specifically for **function/tool calling**.  
 Useful if you want to separate general reasoning from function execution.
 
-![image](../images/Creating_Agents_via_the_Table_View_format_7.png)
+![image](https://github.com/EpicStaff/EpicStaff-resources/blob/main/wiki-images/Creating_Agents_via_the_Table_View_format_7.png)
 
 To find out more about setting up LLMs go here: [LLMs configurations](<../wiki/How-to-set-up-models-(Required-step)>)
 
@@ -76,7 +76,7 @@ To find out more about setting up LLMs go here: [LLMs configurations](<../wiki/H
 Choose the data source the agent should rely on during execution — e.g., web search, internal docs, or no external knowledge.  
 Read how to create knowledge source here: [Knowledge](<../wiki/About-knowledge>)
 
-![image](../images/Creating_Agents_via_the_Table_View_format_8.png)
+![image](https://github.com/EpicStaff/EpicStaff-resources/blob/main/wiki-images/Creating_Agents_via_the_Table_View_format_8.png)
 
 **Maximum Iterations**: Sets the maximum number of steps the agent can take to think, use tools, and generate results during one flow run.
 

@@ -7,14 +7,14 @@ Custom tools allow users to build their own Python-based functions and assign th
 1. Go to the **Tools** page ('Custom' tab) and click the **“Create Custom Tool”** button in the top right corner.  
 2. A modal window will open with the following fields:
 
-![image](../images/Custom_Tools_1.png)
+![image](https://github.com/EpicStaff/EpicStaff-resources/blob/main/wiki-images/Custom_Tools_1.png)
 
 #### **Required Fields:**
 
 * **Name** – unique name for your tool  
 * **Description** – short explanation of what the tool does
 
-![image](../images/Custom_Tools_2.png)
+![image](https://github.com/EpicStaff/EpicStaff-resources/blob/main/wiki-images/Custom_Tools_2.png)
 
 #### **Inputs Description:**
 
@@ -106,7 +106,7 @@ Why it's useful: Defining description in JSON schema allows agent to better uder
 * ⚠️ Press **Enter** or click the `+` button to confirm  
 * ⚠️ *You don’t need to add standard Python libraries manually — some are already included in the environment.*
 
-  ![image](../images/Custom_Tools_3.png)
+  ![image](https://github.com/EpicStaff/EpicStaff-resources/blob/main/wiki-images/Custom_Tools_3.png)
 
 #### **Python Code Editor:**
 
@@ -121,7 +121,7 @@ Why it's useful: Defining description in JSON schema allows agent to better uder
 * To **edit**, hover over the tool and click **Configure**  
 * To **delete**, hover and click the **× (cross)** icon
 
-  ![image](../images/Custom_Tools_4.png)
+  ![image](https://github.com/EpicStaff/EpicStaff-resources/blob/main/wiki-images/Custom_Tools_4.png)
 
 ---
 
@@ -132,6 +132,6 @@ Why it's useful: Defining description in JSON schema allows agent to better uder
 3. In the popup, switch to the **Custom Tools** tab  
 4. Select the tool you want to assign from the list
 
-   ![image](../images/Custom_Tools_5.png)
+   ![image](https://github.com/EpicStaff/EpicStaff-resources/blob/main/wiki-images/Custom_Tools_5.png)
 
 Read how to create and configure agents here: [Staff](<../wiki/About-Staff>)

@@ -12,7 +12,7 @@ Once your project is created, you’ll be redirected to its **main page**, which
 
 Each section can be edited individually and contributes to how the flow will behave during execution.
 
-![image](../images/Project_Main_Page_1.png)
+![image](https://github.com/EpicStaff/EpicStaff-resources/blob/main/wiki-images/Project_Main_Page_1.png)
 
 ### **1\. Details**
 
@@ -40,4 +40,4 @@ Once you’ve added all the needed agents:
 
 Read how to create and configure agents here: [Staff](<../wiki/About-Staff>)
 
-![image](../images/Project_Main_Page_2.png)
+![image](https://github.com/EpicStaff/EpicStaff-resources/blob/main/wiki-images/Project_Main_Page_2.png)

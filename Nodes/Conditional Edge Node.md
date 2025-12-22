@@ -57,4 +57,4 @@ You should connect the conditional edge to two nodes:
 
 The flow will automatically route to the correct one based on the logic.
 
-![image](../images/Conditional_Edge_Node.png)
+![image](https://github.com/EpicStaff/EpicStaff-resources/blob/main/wiki-images/Conditional_Edge_Node.png)

@@ -13,7 +13,7 @@ This makes much easier to monitor why did agent provide answer like that.
     * Similarity value
     * Chunk content
 
-![image](../images/Chunk_Extraction_message.png)
+![image](https://github.com/EpicStaff/EpicStaff-resources/blob/main/wiki-images/Chunk_Extraction_message.png)
 
 ## Additional info
 * Chunk extraction message can be expanded or collapsed

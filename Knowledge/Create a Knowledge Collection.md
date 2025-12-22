@@ -5,7 +5,7 @@ To add a knowledge source:
 1. Go to the **Knowledge Sources** tab.  
 2. Click **\+ New Collection** (top right).
 
-   ![image](../images/Create_a_Knowledge_Collection_1.png)
+   ![image](https://github.com/EpicStaff/EpicStaff-resources/blob/main/wiki-images/Create_a_Knowledge_Collection_1.png)
 
 ### **Required fields:**
 
@@ -19,4 +19,4 @@ Find out how to create an embedding model here: [LLMs](<../wiki/How-to-set-up-mo
    Select one or more files to include in the collection.  
    **Allowed file types**: `PDF`, `CSV`, `DOCX`, `TXT`, `JSON`, `HTML`.
 
-![image](../images/Create_a_Knowledge_Collection_2.png)
+![image](https://github.com/EpicStaff/EpicStaff-resources/blob/main/wiki-images/Create_a_Knowledge_Collection_2.png)

@@ -10,7 +10,7 @@
    * **API Key** – Paste your provider's API key  
    * **Temperature –** value of agent’s ‘creativity’. Higher temperature forces agent to provide more creative results 
 
-   ![image](../images/LLM_Models_tab_1.png)
+   ![image](https://github.com/EpicStaff/EpicStaff-resources/blob/main/wiki-images/LLM_Models_tab_1.png)
 
 3. After filling out everything, click **Add.** The model will appear in the list of all available LLMs.
 
@@ -41,7 +41,7 @@ Again, this tab works the same way. Voice models are used for **speech synthesis
 Once you’ve added models, you can:
 
 * **Edit / Configure** (change name,API key or temperature)  
-  ![image](../images/LLM_Models_tab_3.png)
+  ![image](https://github.com/EpicStaff/EpicStaff-resources/blob/main/wiki-images/LLM_Models_tab_3.png)
 
 * **Delete** (remove from the system)
 
@@ -56,7 +56,7 @@ To make agents actually use a model:
 3. **Click** the cell  
     A small window will appear → select the model you want to assign
 
-![image](../images/LLM_Models_tab_4.png)![image](../images/LLM_Models_tab_5.png)  
+![image](https://github.com/EpicStaff/EpicStaff-resources/blob/main/wiki-images/LLM_Models_tab_4.png)![image](https://github.com/EpicStaff/EpicStaff-resources/blob/main/wiki-images/LLM_Models_tab_5.png)  
 
 ## **Why This Is Important**
 

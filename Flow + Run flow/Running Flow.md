@@ -1,7 +1,7 @@
 ## **Step 1: Create a New Flow**
 
 1. Go to the **Flows** page  
-   ![image](../images/Running_Flow_1.png)  
+   ![image](https://github.com/EpicStaff/EpicStaff-resources/blob/main/wiki-images/Running_Flow_1.png)  
 2. Click the **➕ Create Flow** button (top right corner)  
 3. A small window will open – enter:  
    * **Flow Name** (required)  
@@ -28,7 +28,7 @@ From there, you can add and connect different types of nodes:
 
 You can find out more about nodes and how to manage them here: [Nodes](?tab=t.ibinnho3xg80)
 
-![image](../images/Running_Flow_2.png)![image](../images/Running_Flow_3.png) 
+![image](https://github.com/EpicStaff/EpicStaff-resources/blob/main/wiki-images/Running_Flow_2.png)![image](https://github.com/EpicStaff/EpicStaff-resources/blob/main/wiki-images/Running_Flow_3.png) 
 
 ---
 
@@ -50,7 +50,7 @@ For better navigation you can click on the magnifying glass icon, then you will 
 2. Arrows will appear between them  
 3. This defines the **execution order** – from Start to Finish
 
-![image](../images/Running_Flow_4.png) 
+![image](https://github.com/EpicStaff/EpicStaff-resources/blob/main/wiki-images/Running_Flow_4.png) 
 
 ⚠️ ***Important***: Your flow will run *exactly* in the order of these connections.
 
@@ -58,7 +58,7 @@ To **delete a connection**:
 
 Click on the arrow and press **Delete** or use the **trash icon** 
 
-**![image](../images/Running_Flow_5.png)**
+**![image](https://github.com/EpicStaff/EpicStaff-resources/blob/main/wiki-images/Running_Flow_5.png)**
 
 To delete a node: click it, then use the delete key or the trash icon.
 
@@ -83,7 +83,7 @@ We explain **variables** separately – but they let nodes exchange data and res
 Before running, you **must save** your flow:
 
 1. Click **Save** (top right corner)  
-   ![image](../images/Running_Flow_6.png)   
+   ![image](https://github.com/EpicStaff/EpicStaff-resources/blob/main/wiki-images/Running_Flow_6.png)   
 2. Then click **Run**
 
 You will be redirected to the **Run Session Page**, where you can watch your flow execute live.
@@ -104,13 +104,13 @@ As your flow runs:
       * The **tool output**  
     * Final result or decision
 
-![image](../images/Running_Flow_7.png) 
+![image](https://github.com/EpicStaff/EpicStaff-resources/blob/main/wiki-images/Running_Flow_7.png) 
 
-![image](../images/Running_Flow_8.png) 
+![image](https://github.com/EpicStaff/EpicStaff-resources/blob/main/wiki-images/Running_Flow_8.png) 
 
-![image](../images/Running_Flow_9.png) 
+![image](https://github.com/EpicStaff/EpicStaff-resources/blob/main/wiki-images/Running_Flow_9.png) 
 
-![image](../images/Running_Flow_10.png) 
+![image](https://github.com/EpicStaff/EpicStaff-resources/blob/main/wiki-images/Running_Flow_10.png) 
 
 ---
 
@@ -121,17 +121,17 @@ Each time you run a flow, it creates a **session** – a full log of what happen
 You can find past sessions in two places:
 
 1. On the Run Page: click the **Sessions** button (top right)  
-   ![image](../images/Running_Flow_11.png)  
+   ![image](https://github.com/EpicStaff/EpicStaff-resources/blob/main/wiki-images/Running_Flow_11.png)  
 2. On the Flows list: click **View Sessions** next to any flow
 
-![image](../images/Running_Flow_12.png) 
+![image](https://github.com/EpicStaff/EpicStaff-resources/blob/main/wiki-images/Running_Flow_12.png) 
 
 From the sessions panel, you can:
 
 * **Open** any session to review it step-by-step
 
-![image](../images/Running_Flow_13.png) 
+![image](https://github.com/EpicStaff/EpicStaff-resources/blob/main/wiki-images/Running_Flow_13.png) 
 
 * **Filter** by status  
-  ![image](../images/Running_Flow_14.png)  
+  ![image](https://github.com/EpicStaff/EpicStaff-resources/blob/main/wiki-images/Running_Flow_14.png)  
 * **Delete** sessions using the ❌ icon

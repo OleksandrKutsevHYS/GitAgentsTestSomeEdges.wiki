@@ -28,7 +28,7 @@ This is where you **define the format or structure** of the agent’s answer.
 “A numbered list of three options, each with name, price, and link.”  
 “JSON with fields: destination, price, airline, departure\_time.”
 
-![image](../images/Tasks_3.png)
+![image](https://github.com/EpicStaff/EpicStaff-resources/blob/main/wiki-images/Tasks_3.png)
 
 ### **⚠️ Important:**
 
@@ -42,7 +42,7 @@ Tasks **cannot run without an agent**, but agents without tasks are allowed.
 
 Find out more about how to pass variables through tasks here: [Variables](<../wiki/About-Variables>)
 
-![image](../images/Tasks_4.png)
+![image](https://github.com/EpicStaff/EpicStaff-resources/blob/main/wiki-images/Tasks_4.png)
 
 ### **Additional options per task:**
 
@@ -50,7 +50,7 @@ Find out more about how to pass variables through tasks here: [Variables](<../wi
 
 Read more about Human input here: [Human Input](<../wiki/How-to-enable-Human-Input>)
 
-![image](../images/Tasks_5.png)
+![image](https://github.com/EpicStaff/EpicStaff-resources/blob/main/wiki-images/Tasks_5.png)
 
 * **Knowledge Query** – Knowledge qeury that agent will use to extract [Knowledge Chunks](<../wiki/About-knowledge>)
 * **Task Tools** – Tools specified for current task. [Learn More](<../wiki/About-Tools>)
@@ -78,10 +78,10 @@ You can provide JSON for task’s **output model** that LLM will generate.
 To do this, you need to specify the properties of the schema, there must be a field with a name **question**. Inside this object there should be a **description** for LLM about the field content and **type** of this field (for example **string**).  
 There may be any amount of fields, but in example there is only one. You can disable use of schema in any moment by switch in settings.
 
-![image](../images/Tasks_6.png)
+![image](https://github.com/EpicStaff/EpicStaff-resources/blob/main/wiki-images/Tasks_6.png)
 
 **Note**:  
 If the **last task** of the project contains the **Output Model**, then the result of the **project node** will be the same format as described in the last task.
 
 **Task Context** allows agents to generate answers based on provided context from previous tasks. To enable it, use checkboxes under the Task Context section (available from 2nd task in order).  
-![image](../images/Tasks_7.png)
+![image](https://github.com/EpicStaff/EpicStaff-resources/blob/main/wiki-images/Tasks_7.png)
